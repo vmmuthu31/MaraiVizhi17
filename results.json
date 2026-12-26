@@ -1,0 +1,52 @@
+{
+  "N": 10000,
+  "geometryMaxError_m": 9.947598300641403e-14,
+  "stopMaxError_m": 1.7195134205394424e-12,
+  "inverseMaxError_m": 3.552713678800501e-14,
+  "searchChecks": 20000,
+  "elapsed_ms": 616.6687909999999,
+  "base": {
+    "speed": 40,
+    "time": 1.5,
+    "brake": 5,
+    "gap": 6,
+    "width": 2.5,
+    "path": 5,
+    "cap": 100
+  },
+  "results": [
+    {
+      "shift": 0,
+      "ray": 12,
+      "sight": 12,
+      "stop": 29.01234567901234,
+      "margin": -17.01234567901234,
+      "threshold": 20.793304970466313,
+      "worst": -33.53125,
+      "negative": 10000,
+      "repeat": 10000
+    },
+    {
+      "shift": 9,
+      "ray": 30,
+      "sight": 30,
+      "stop": 29.01234567901234,
+      "margin": 0.9876543209876587,
+      "threshold": 40.948509917436745,
+      "worst": -15.53125,
+      "negative": 4136,
+      "repeat": 4188
+    },
+    {
+      "shift": 17,
+      "ray": 46,
+      "sight": 46,
+      "stop": 29.01234567901234,
+      "margin": 16.98765432098766,
+      "threshold": 54.796087926012696,
+      "worst": 0.46875,
+      "negative": 0,
+      "repeat": 0
+    }
+  ]
+}
