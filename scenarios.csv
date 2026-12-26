@@ -1,0 +1,8 @@
+case,speed_kmh,reaction_s,deceleration_mps2,gap_m,outer_edge_m,path_m,cap_m,nominal_shift_m,full_range_shift_m,worst_margin_at_17m,negative_at_17m_of_10000
+default,40,1.5,5,6,2.5,5,100,9,17,0.46875,0
+closer_path,40,1.5,5,6,2.5,4.9,100,9,17.5,-0.43125,0
+wider_bus,40,1.5,5,6,2.6,5,100,9.5,18,-1.26202,1
+limited_detection,40,1.5,5,6,2.5,5,18,infeasible,infeasible,-26.53125,10000
+slower,20,1.5,5,6,2.5,5,18,0,infeasible,-1.91705,74
+weaker_braking,40,1.5,3,6,2.5,5,100,13,infeasible,-19.06250,1415
+longer_reaction,40,2.5,5,6,2.5,5,100,14.5,23.5,-12.03125,1568
