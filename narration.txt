@@ -1,0 +1,13 @@
+At a college gate, a stopped bus hides a pedestrian. Watch the motorbike approaching from the left.
+At forty kilometres an hour, the rider needs twenty-nine metres to stop. Only twelve are available.
+By the time the rider reacts, the bike has already passed the crossing.
+Our team, Griffin A I, built this offline simulator to test a simple change. Move the bus stop.
+Nine metres back, the rider now stops just short of the crossing. But will that always work?
+Vary reaction time, speed, braking and bus position. Over four thousand simulated rides fall short.
+At seventeen metres, even the worst combination leaves nearly half a metre to spare.
+Now watch what happens when the rider moves just ten centimetres closer to the kerb.
+Ten thousand random trials still pass. Yet the worst combination falls short by forty-three centimetres.
+Checking that combination changes our answer to seventeen and a half metres for this example.
+If visibility drops to eighteen metres, moving the bus alone cannot solve the problem.
+Even at twenty kilometres an hour, the starting layout only works under some assumptions.
+Next, we'll measure sightlines on a closed site. These simulations cannot tell us how many crashes we'd prevent.
